@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartões de Futuro</title>
+<style>
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+padding:40px;
+}
+.container{
+max-width:900px;
+margin:auto;
+}
+h1{
+color:white;
+text-align:center;
+margin-bottom:30px;
+}
+.card{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+label{
+font-weight:600;
+display:block;
+margin-bottom:10px;
+}
+select,input{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:16px;
+}
+.checkbox-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:8px;
+}
+button{
+width:100%;
+padding:18px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#ff7a18;
+color:white;
+cursor:pointer;
+}
+button:hover{
+background:#ff5e00;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🚀 Cartões de Futuro</h1>
+<div class="card">
+<label>👤 Seu nome</label>
+<input id="nome">
+</div>
+<div class="card">
+<label>💼 Área de atuação profissional</label>
+<select id="area">
+<option>Tecnologia e programação</option>
+<option>Inteligência artificial e dados</option>
+<option>Design e criatividade</option>
+<option>Arquitetura e urbanismo</option>
+<option>Engenharia</option>
+<option>Saúde</option>
+<option>Psicologia</option>
+<option>Educação</option>
+<option>Direito</option>
+<option>Administração e negócios</option>
+<option>Empreendedorismo</option>
+<option>Marketing e publicidade</option>
+<option>Produção audiovisual</option>
+<option>Jornalismo</option>
+<option>Artes</option>
+<option>Gastronomia</option>
+<option>Esportes</option>
+<option>Pesquisa científica</option>
+<option>Meio ambiente</option>
+<option>Turismo</option>
+<option>Relações internacionais</option>
+<option>Segurança pública</option>
+<option>Desenvolvimento de jogos</option>
+<option>Produção cultural</option>
+<option>Trabalho social / ONG</option>
+</select>
+</div>
+<div class="card">
+<label>🌱 Estilo de vida</label>
+<select id="estiloVida">
+<option>Vida tranquila e equilibrada</option>
+<option>Vida urbana movimentada</option>
+<option>Rotina flexível</option>
+<option>Trabalho remoto</option>
+<option>Vida criativa</option>
+<option>Vida minimalista</option>
+<option>Foco em estabilidade financeira</option>
+<option>Vida aventureira</option>
+<option>Equilíbrio entre trabalho e lazer</option>
+</select>
+</div>
+<div class="card">
+<label>🏡 Local de moradia</label>
+<select id="moradia">
+<option>Grande cidade</option>
+<option>Cidade média</option>
+<option>Interior</option>
+<option>Litoral</option>
+<option>Outro país</option>
+<option>Região rural</option>
+<option>Vida nômade digital</option>
+<option>Perto da natureza</option>
+</select>
+</div>
+<div class="card">
+<label>🎓 Formação</label>
+<select id="formacao">
+<option>Universidade pública</option>
+<option>Universidade privada</option>
+<option>Curso técnico</option>
+<option>Estudar no exterior</option>
+<option>Empreender sem faculdade</option>
+<option>Cursos online</option>
+<option>Pós-graduação</option>
+<option>Aprender trabalhando</option>
+</select>
+</div>
+<div class="card">
+<label>❤️ Estrutura familiar</label>
+<select id="familia">
+<option>Solteiro(a)</option>
+<option>Namorando</option>
+<option>Em um relacionamento sério</option>
+<option>Casado(a)</option>
+<option>Casado(a) com filhos</option>
+<option>Casado(a) sem filhos</option>
+<option>Morando com amigos</option>
+<option>Morando com família</option>
+<option>Somente eu e meus pets</option>
+<option>Família grande</option>
+<option>Família pequena</option>
+</select>
+</div>
+<div class="card">
+<label>🎮 Hobbies (até 3)</label>
+<div class="checkbox-grid">
+<label><input type="checkbox" name="hobby" value="Esportes"> ⚽ Esportes</label>
+<label><input type="checkbox" name="hobby" value="Música"> 🎵 Música</label>
+<label><input type="checkbox" name="hobby" value="Games"> 🎮 Games</label>
+<label><input type="checkbox" name="hobby" value="Viagens"> ✈️ Viagens</label>
+<label><input type="checkbox" name="hobby" value="Leitura"> 📚 Leitura</label>
+<label><input type="checkbox" name="hobby" value="Fotografia"> 📸 Fotografia</label>
+<label><input type="checkbox" name="hobby" value="Cinema"> 🎬 Cinema</label>
+<label><input type="checkbox" name="hobby" value="Culinária"> 🍳 Culinária</label>
+<label><input type="checkbox" name="hobby" value="Dança"> 💃 Dança</label>
+<label><input type="checkbox" name="hobby" value="Natureza"> 🌲 Trilhas</label>
+</div>
+</div>
+<div class="card">
+<label>⭐ Valores pessoais (até 3)</label>
+<div class="checkbox-grid">
+<label><input type="checkbox" name="valor" value="Liberdade"> Liberdade</label>
+<label><input type="checkbox" name="valor" value="Segurança financeira"> Segurança financeira</label>
+<label><input type="checkbox" name="valor" value="Criatividade"> Criatividade</label>
+<label><input type="checkbox" name="valor" value="Justiça social"> Justiça social</label>
+<label><input type="checkbox" name="valor" value="Estabilidade"> Estabilidade</label>
+<label><input type="checkbox" name="valor" value="Aprendizado constante"> Aprendizado constante</label>
+<label><input type="checkbox" name="valor" value="Independência"> Independência</label>
+<label><input type="checkbox" name="valor" value="Família"> Família</label>
+</div>
+</div>
+<div class="card">
+<label>🌍 Impacto que deseja gerar</label>
+<select id="impacto">
+<option>Melhorar a educação</option>
+<option>Proteger o meio ambiente</option>
+<option>Criar novas tecnologias</option>
+<option>Promover saúde</option>
+<option>Ajudar comunidades</option>
+<option>Produzir arte e cultura</option>
+<option>Inovar no mercado</option>
+<option>Inspirar pessoas</option>
+</select>
+</div>
+<div class="card">
+<label>🤝 Rede de apoio</label>
+<select id="rede">
+<option>Família</option>
+<option>Amigos</option>
+<option>Mentores e professores</option>
+<option>Comunidade</option>
+<option>Parceiro(a)</option>
+<option>Colegas de trabalho</option>
+<option>Rede profissional</option>
+</select>
+</div>
+<div class="card">
+<label>⚡ Desafios possíveis</label>
+<select id="desafios">
+<option>Falta de dinheiro</option>
+<option>Conciliar trabalho e estudo</option>
+<option>Mudar de cidade</option>
+<option>Mudar de país</option>
+<option>Recomeçar carreira</option>
+<option>Competição profissional</option>
+<option>Pressão social</option>
+</select>
+</div>
+<button onclick="enviar()">Enviar meu futuro 🚀</button>
+</div>
+<script>
+const api="https://script.google.com/macros/s/AKfycbwm2rpb1Dtc5d1DRTnFUMLhLZo1p1wUS-zu5osQMfaScrrhC_3NbWOtBxR-w_2jiawW6Q/exec"
+function enviar(){
+const hobbies=[...document.querySelectorAll('input[name="hobby"]:checked')].map(e=>e.value)
+const valores=[...document.querySelectorAll('input[name="valor"]:checked')].map(e=>e.value)
+const dados={
+nome:document.getElementById("nome").value,
+area:document.getElementById("area").value,
+estiloVida:document.getElementById("estiloVida").value,
+moradia:document.getElementById("moradia").value,
+formacao:document.getElementById("formacao").value,
+familia:document.getElementById("familia").value,
+hobbies:hobbies.join(", "),
+valores:valores.join(", "),
+impacto:document.getElementById("impacto").value,
+rede:document.getElementById("rede").value,
+desafios:document.getElementById("desafios").value
+}
+fetch(api,{
+method:"POST",
+body:JSON.stringify(dados)
+})
+alert("Seu projeto de futuro foi enviado 🚀")
+}
+</script>
+</body>
+</html>
